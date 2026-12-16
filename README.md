@@ -23,25 +23,6 @@ Dengan adanya aplikasi ini, peserta dapat menemukan event lari dan melakukan pen
 
 </div>
 
----
-
-## 📑 Daftar Isi
-
-- [Tentang Aplikasi](#-tentang-aplikasi)
-- [Fitur Aplikasi](#-fitur-aplikasi)
-- [Teknologi](#-teknologi-yang-digunakan)
-- [Persyaratan Sistem](#-persyaratan-sistem)
-- [Instalasi Project](#-instalasi-project)
-- [Konfigurasi Database](#-konfigurasi-database)
-- [Konfigurasi Midtrans](#-konfigurasi-midtrans)
-- [Menjalankan Aplikasi](#-menjalankan-aplikasi)
-- [Panduan Penggunaan](#-panduan-penggunaan)
-- [Struktur Folder](#-struktur-folder)
-- [Keamanan](#-keamanan-aplikasi)
-- [Developer](#-developer)
-
----
-
 ## 📌 Tentang Aplikasi
 
 Run Event dikembangkan sebagai platform digital untuk membantu proses pengelolaan kegiatan olahraga, khususnya event lari.
