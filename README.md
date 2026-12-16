@@ -1,64 +1,106 @@
-# 🏃 RunEvent – Platform Pendaftaran Event Lari
+&#x20;\<div align="center">
 
-RunEvent adalah aplikasi berbasis web yang dikembangkan menggunakan Laravel untuk mempermudah proses pengelolaan dan pendaftaran event lari. Aplikasi ini menyediakan sistem pendaftaran peserta secara online, pengelolaan event oleh admin, penggunaan kupon diskon, serta pembayaran digital melalui integrasi Midtrans.
+\<img src="[https://laravel.com/img/logomark.min.svg](https://laravel.com/img/logomark.min.svg)" width="85" alt="Laravel Logo">
 
-Aplikasi ini memiliki dua jenis pengguna, yaitu peserta dan admin, dengan hak akses dan fitur yang berbeda.
+# 🏃 RUN EVENT
 
-## ✨ Fitur Utama
+### Running Event Registration Platform
 
-### 1. Peserta
-- Registrasi dan login akun peserta.
-- Melihat daftar event lari yang tersedia.
-- Melihat informasi dan detail event.
-- Melakukan pendaftaran event.
-- Melihat daftar event yang telah diikuti.
-- Menggunakan kupon diskon saat pendaftaran.
-- Melakukan pembayaran melalui Midtrans.
-- Melihat status pembayaran dan pendaftaran.
+**Platform Pendaftaran dan Pengelolaan Event Lari Berbasis Web**
 
-### 2. Admin
-- Dashboard untuk memantau data aplikasi.
-- Mengelola data event lari.
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=F05340&center=true&vCenter=true&width=500&lines=Discover+Running+Events;Register+Your+Favorite+Race;Run+Together%2C+Achieve+Together](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&pause=1000\&color=F05340\&center=true\&vCenter=true\&width=500\&lines=Discover+Running+Events;Register+Your+Favorite+Race;Run+Together%2C+Achieve+Together)!" alt="Typing SVG">
+
+
+
+
+\
+
+
+\<br>
+
+[**Repository**](https://github.com/sensehasan16/project-web-lari)
+
+\</div>
+
+---
+
+## 📌 Tentang Project
+
+**Run Event** merupakan aplikasi berbasis web yang dikembangkan menggunakan framework Laravel untuk mempermudah proses pendaftaran dan pengelolaan event lari secara online.
+
+Aplikasi ini memungkinkan peserta untuk mencari event lari, melakukan pendaftaran, menggunakan kupon diskon, serta melakukan pembayaran secara digital melalui integrasi Midtrans.
+
+Selain itu, tersedia halaman administrator untuk mengelola event, kategori, kota, kupon, dan data peserta.
+
+## ✨ Fitur Aplikasi
+
+\<table>
+\<tr>
+\<td width="50%">
+
+### 🏃 Peserta
+
+- Registrasi dan login peserta.
+- Melihat daftar event lari.
+- Melihat detail event.
+- Mendaftar event lari.
+- Melihat event yang diikuti.
+- Menggunakan kode kupon.
+- Melakukan pembayaran Midtrans.
+- Memeriksa status pembayaran.
+
+\</td>
+\<td width="50%">
+
+### ⚙️ Administrator
+
+- Dashboard admin.
+- Mengelola event.
 - Mengelola kategori event.
-- Mengelola kota penyelenggaraan.
+- Mengelola kota.
 - Mengelola kupon diskon.
-- Melihat dan mengelola data peserta.
-- Melihat daftar peserta pada setiap event.
-- Mengekspor data peserta ke format CSV.
-- Mengelola pendaftaran yang belum dibayar.
+- Mengelola data peserta.
+- Melihat peserta berdasarkan event.
+- Ekspor data peserta ke CSV.
 
-### 3. Sistem Otomatis
-- Pengelolaan kuota event secara otomatis.
-- Validasi ketersediaan kuota ketika pendaftaran.
-- Penggunaan database transaction untuk menjaga konsistensi data pendaftaran.
+\</td>
+\</tr>
+\</table>
+
+### 🔄 Sistem Otomatis
+
+- Pengelolaan kuota peserta.
+- Validasi kuota sebelum pendaftaran.
+- Database transaction untuk menjaga konsistensi pendaftaran.
 - Integrasi pembayaran Midtrans.
-- Pembaruan status pembayaran melalui notifikasi (webhook) Midtrans.
+- Pembaruan status pembayaran melalui webhook.
 
-## 🛠️ Teknologi yang Digunakan
+## 🛠️ Teknologi
 
-| Teknologi | Kegunaan |
-|---|---|
-| PHP 8.3+ | Bahasa pemrograman backend |
-| Laravel 13 | Framework backend |
-| MySQL / SQLite | Database |
-| Blade | Template halaman |
-| Tailwind CSS | Styling antarmuka |
-| Alpine.js | Interaksi frontend |
-| Vite | Asset bundler |
-| Midtrans | Payment Gateway |
-| Composer | Dependency management |
-| NPM | Frontend package management |
+| Teknologi      | Keterangan         |
+| -------------- | ------------------ |
+| PHP 8.3+       | Bahasa pemrograman |
+| Laravel 13     | Backend framework  |
+| MySQL / SQLite | Database           |
+| Blade          | Template engine    |
+| Tailwind CSS   | Styling            |
+| Alpine.js      | Interaksi frontend |
+| Vite           | Asset bundler      |
+| Midtrans       | Payment gateway    |
+| Composer       | Dependency manager |
+| NPM            | Package manager    |
 
-## 📋 Persyaratan Instalasi
+## 📋 Persyaratan
 
-Pastikan perangkat sudah memiliki:
-- PHP versi 8.3 atau lebih baru.
+Sebelum menjalankan aplikasi, pastikan sudah menginstal:
+
+- PHP 8.3 atau lebih baru.
 - Composer.
 - Node.js dan NPM.
-- MySQL atau SQLite.
+- Database SQLite atau MySQL.
 - Git.
 
-## 🚀 Cara Instalasi dan Menjalankan Aplikasi
+## 🚀 Instalasi Project
 
 ### 1. Clone Repository
 
@@ -66,7 +108,7 @@ Pastikan perangkat sudah memiliki:
 git clone https://github.com/sensehasan16/project-web-lari.git
 ```
 
-Masuk ke folder project:
+Masuk ke direktori project:
 
 ```bash
 cd project-web-lari
@@ -94,7 +136,7 @@ Salin file `.env.example` menjadi `.env`.
 cp .env.example .env
 ```
 
-Untuk pengguna Windows, file juga bisa disalin secara manual melalui File Explorer.
+Jika menggunakan Windows, file `.env.example` juga bisa disalin secara manual kemudian diubah namanya menjadi `.env`.
 
 Generate application key:
 
@@ -104,20 +146,40 @@ php artisan key:generate
 
 ### 4. Konfigurasi Database
 
-Buka file `.env`, kemudian sesuaikan konfigurasi database.
+Aplikasi menyediakan konfigurasi SQLite sebagai database bawaan.
 
-Contoh menggunakan MySQL:
+**Pilihan A – Menggunakan SQLite**
+
+Atur bagian database pada `.env`:
 
 ```env
-DB_CONNECTION=
+DB_CONNECTION=sqlite
+```
+
+Pastikan file database tersedia di:
+
+```text
+database/database.sqlite
+```
+
+Jika belum tersedia, buat file tersebut terlebih dahulu.
+
+**Pilihan B – Menggunakan MySQL**
+
+Jika ingin menggunakan MySQL, buat database melalui phpMyAdmin atau MySQL dengan nama `project_web_lari`.
+
+Kemudian ubah konfigurasi `.env`:
+
+```env
+DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_DATABASE=project_web_lari
-DB_USERNAME=
+DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-Buat database dengan nama `project_web_lari` melalui phpMyAdmin atau MySQL.
+Sesuaikan username dan password berdasarkan konfigurasi MySQL masing-masing.
 
 ### 5. Jalankan Migration
 
@@ -129,63 +191,85 @@ php artisan migrate
 
 ### 6. Konfigurasi Midtrans
 
-Siapkan akun Midtrans dan masukkan kredensial pembayaran ke dalam file `.env` sesuai nama variabel yang digunakan pada konfigurasi aplikasi.
+Untuk mengaktifkan pembayaran, siapkan akun Midtrans.
 
-Gunakan Server Key dan Client Key dari lingkungan Sandbox untuk pengujian.
-
-Pastikan URL webhook atau Payment Notification Midtrans diarahkan ke endpoint:
+1. Buat akun melalui [Midtrans](https://midtrans.com/).
+2. Masuk ke dashboard Midtrans.
+3. Gunakan kredensial Sandbox untuk pengujian.
+4. Masukkan Server Key dan Client Key sesuai konfigurasi yang digunakan pada source code aplikasi.
+5. Konfigurasikan Payment Notification URL menuju endpoint webhook:
 
 ```text
 /peserta/payment/notification
 ```
 
+Pastikan endpoint dapat diakses oleh layanan Midtrans.
+
+> Jangan memasukkan Server Key atau kredensial rahasia ke repository publik.
+
 ### 7. Jalankan Aplikasi
 
-Jalankan frontend:
+Jalankan Vite:
 
 ```bash
 npm run dev
 ```
 
-Buka terminal baru, kemudian jalankan server Laravel:
+Buka terminal baru dan jalankan Laravel:
 
 ```bash
 php artisan serve
 ```
 
-Akses aplikasi melalui browser:
+Buka browser:
 
 ```text
 http://127.0.0.1:8000
 ```
 
-## 📖 Panduan Penggunaan Aplikasi
+\<details> \<summary>\<b>📦 Build frontend untuk production\</b>\</summary>
 
-### A. Penggunaan sebagai Peserta
+Jika ingin membuat asset frontend untuk production:
 
-1. Buka halaman utama aplikasi.
-2. Pilih menu event untuk melihat daftar event lari.
-3. Pilih event yang ingin diikuti.
-4. Buat akun melalui menu registrasi peserta jika belum memiliki akun.
+```bash
+npm run build
+```
+
+\</details>
+
+---
+
+## 📖 Cara Menggunakan Aplikasi
+
+### 🏃 A. Panduan Peserta
+
+1. Buka halaman utama Run Event.
+2. Pilih menu event untuk melihat event yang tersedia.
+3. Pilih salah satu event untuk melihat detailnya.
+4. Lakukan registrasi akun peserta jika belum memiliki akun.
 5. Login menggunakan akun peserta.
-6. Pilih event dan isi formulir pendaftaran.
-7. Masukkan kode kupon apabila tersedia.
-8. Periksa ringkasan pendaftaran dan total pembayaran.
-9. Lakukan pembayaran melalui Midtrans.
-10. Periksa status pembayaran dan pendaftaran melalui menu event saya.
+6. Pilih event yang ingin diikuti.
+7. Isi formulir pendaftaran sesuai informasi yang diminta.
+8. Masukkan kode kupon jika tersedia.
+9. Periksa total biaya pendaftaran.
+10. Lanjutkan pembayaran melalui Midtrans.
+11. Setelah pembayaran, periksa status pendaftaran melalui menu Event Saya.
 
-### B. Penggunaan sebagai Admin
+### ⚙️ B. Panduan Administrator
 
-1. Login menggunakan akun yang memiliki hak akses admin.
-2. Masuk ke halaman dashboard admin.
-3. Kelola data event melalui menu Events.
-4. Kelola kategori dan kota melalui menu Categories dan Cities.
-5. Tambahkan atau kelola kupon melalui menu Coupons.
-6. Pantau data peserta melalui menu Participants.
-7. Lihat peserta berdasarkan event yang dipilih.
-8. Ekspor data peserta apabila diperlukan.
+1. Login menggunakan akun yang memiliki hak akses administrator.
+2. Masuk ke dashboard admin.
+3. Pilih menu Events untuk mengelola event lari.
+4. Kelola Categories untuk mengatur kategori event.
+5. Kelola Cities untuk mengatur kota penyelenggaraan.
+6. Gunakan menu Coupons untuk mengelola kode diskon.
+7. Buka menu Participants untuk melihat data peserta.
+8. Pilih event untuk melihat peserta yang terdaftar.
+9. Gunakan fitur ekspor CSV jika ingin mengunduh data peserta.
 
-## 📁 Struktur Folder
+---
+
+## 📂 Struktur Project
 
 ```text
 project-web-lari/
@@ -214,36 +298,51 @@ project-web-lari/
 │
 ├── storage/
 ├── tests/
+│
 ├── .env.example
 ├── artisan
 ├── composer.json
 ├── package.json
+├── vite.config.js
 └── README.md
 ```
 
-## 🔐 Hak Akses Pengguna
+## 🔐 Hak Akses
 
-| Pengguna | Hak Akses |
-|---|---|
-| Peserta | Melihat event, mendaftar, dan melakukan pembayaran |
-| Admin | Mengelola event, kategori, kota, kupon, dan peserta |
+| Role    | Akses                                               |
+| ------- | --------------------------------------------------- |
+| Guest   | Melihat halaman utama dan daftar event              |
+| Peserta | Registrasi, login, pendaftaran event, pembayaran    |
+| Admin   | Mengelola event, kategori, kota, kupon, dan peserta |
 
-## ⚠️ Catatan
+## 🔒 Keamanan
 
-- Pastikan database sudah dikonfigurasi sebelum menjalankan aplikasi.
-- Akun admin harus memiliki hak akses admin agar dapat membuka dashboard admin.
-- Gunakan kredensial Midtrans Sandbox untuk pengujian pembayaran.
-- Jangan membagikan file `.env` karena berisi informasi konfigurasi dan kredensial aplikasi.
-- Pastikan webhook Midtrans dapat diakses agar pembaruan status pembayaran berjalan dengan baik.
+- Menggunakan autentikasi untuk membatasi akses pengguna.
+- Memisahkan hak akses peserta dan administrator.
+- Menggunakan middleware untuk melindungi halaman admin.
+- Menggunakan database transaction dalam proses pendaftaran.
+- Menyimpan konfigurasi rahasia pada file `.env`.
 
 ## 👨‍💻 Developer
 
-**Project:** RunEvent – Platform Pendaftaran Event Lari
+\<div align="center">
 
-**Repository:** https://github.com/sensehasan16/project-web-lari
+**RUN EVENT PROJECT**
 
-**Framework:** Laravel
+Developed by **Sense Hasan**
+
+
+
+\<br>
+
+*Run Together, Achieve Together! 🏃*
+
+\</div>
 
 ---
 
-Dikembangkan sebagai project aplikasi web untuk pengelolaan dan pendaftaran event lari secara online.
+\<div align="center">
+
+**⭐ Jika project ini bermanfaat, jangan lupa berikan Star pada repository ini!**
+
+\</div>
