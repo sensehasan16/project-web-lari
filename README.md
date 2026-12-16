@@ -3,7 +3,7 @@
 
 ![Laravel](https://laravel.com/img/logomark.min.svg)
 
-# 🏃 RUN EVENT
+#RUN EVENT
 
 ### Running Event Registration Platform
 
