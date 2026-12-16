@@ -1,4 +1,4 @@
-# 🏃 RUN EVENT
+**RUN EVENT**
 ### Running Event Registration Platform
 
 ![Laravel](https://laravel.com/img/logomark.min.svg)
@@ -242,11 +242,11 @@ project_web_lari
 Kemudian ubah konfigurasi pada file `.env`:
 
 ```env
-DB_CONNECTION=mysql
+DB_CONNECTION=m
 DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_DATABASE=project_web_lari
-DB_USERNAME=root
+DB_USERNAME=
 DB_PASSWORD=
 ```
 
