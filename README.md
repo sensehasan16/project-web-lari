@@ -1,58 +1,249 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🏃 RunEvent – Platform Pendaftaran Event Lari
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+RunEvent adalah aplikasi berbasis web yang dikembangkan menggunakan Laravel untuk mempermudah proses pengelolaan dan pendaftaran event lari. Aplikasi ini menyediakan sistem pendaftaran peserta secara online, pengelolaan event oleh admin, penggunaan kupon diskon, serta pembayaran digital melalui integrasi Midtrans.
 
-## About Laravel
+Aplikasi ini memiliki dua jenis pengguna, yaitu peserta dan admin, dengan hak akses dan fitur yang berbeda.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## ✨ Fitur Utama
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+### 1. Peserta
+- Registrasi dan login akun peserta.
+- Melihat daftar event lari yang tersedia.
+- Melihat informasi dan detail event.
+- Melakukan pendaftaran event.
+- Melihat daftar event yang telah diikuti.
+- Menggunakan kupon diskon saat pendaftaran.
+- Melakukan pembayaran melalui Midtrans.
+- Melihat status pembayaran dan pendaftaran.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+### 2. Admin
+- Dashboard untuk memantau data aplikasi.
+- Mengelola data event lari.
+- Mengelola kategori event.
+- Mengelola kota penyelenggaraan.
+- Mengelola kupon diskon.
+- Melihat dan mengelola data peserta.
+- Melihat daftar peserta pada setiap event.
+- Mengekspor data peserta ke format CSV.
+- Mengelola pendaftaran yang belum dibayar.
 
-## Learning Laravel
+### 3. Sistem Otomatis
+- Pengelolaan kuota event secara otomatis.
+- Validasi ketersediaan kuota ketika pendaftaran.
+- Penggunaan database transaction untuk menjaga konsistensi data pendaftaran.
+- Integrasi pembayaran Midtrans.
+- Pembaruan status pembayaran melalui notifikasi (webhook) Midtrans.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## 🛠️ Teknologi yang Digunakan
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+| Teknologi | Kegunaan |
+|---|---|
+| PHP 8.3+ | Bahasa pemrograman backend |
+| Laravel 13 | Framework backend |
+| MySQL / SQLite | Database |
+| Blade | Template halaman |
+| Tailwind CSS | Styling antarmuka |
+| Alpine.js | Interaksi frontend |
+| Vite | Asset bundler |
+| Midtrans | Payment Gateway |
+| Composer | Dependency management |
+| NPM | Frontend package management |
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+## 📋 Persyaratan Instalasi
 
-## Agentic Development
+Pastikan perangkat sudah memiliki:
+- PHP versi 8.3 atau lebih baru.
+- Composer.
+- Node.js dan NPM.
+- MySQL atau SQLite.
+- Git.
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+## 🚀 Cara Instalasi dan Menjalankan Aplikasi
+
+### 1. Clone Repository
 
 ```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+git clone https://github.com/sensehasan16/project-web-lari.git
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+Masuk ke folder project:
 
-## Contributing
+```bash
+cd project-web-lari
+```
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### 2. Install Dependency
 
-## Code of Conduct
+Install dependency Laravel:
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+```bash
+composer install
+```
 
-## Security Vulnerabilities
+Install dependency frontend:
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+```bash
+npm install
+```
 
-## License
+### 3. Konfigurasi Environment
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Salin file `.env.example` menjadi `.env`.
+
+```bash
+cp .env.example .env
+```
+
+Untuk pengguna Windows, file juga bisa disalin secara manual melalui File Explorer.
+
+Generate application key:
+
+```bash
+php artisan key:generate
+```
+
+### 4. Konfigurasi Database
+
+Buka file `.env`, kemudian sesuaikan konfigurasi database.
+
+Contoh menggunakan MySQL:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=project_web_lari
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+Buat database dengan nama `project_web_lari` melalui phpMyAdmin atau MySQL.
+
+### 5. Jalankan Migration
+
+Untuk membuat tabel database:
+
+```bash
+php artisan migrate
+```
+
+### 6. Konfigurasi Midtrans
+
+Siapkan akun Midtrans dan masukkan kredensial pembayaran ke dalam file `.env` sesuai nama variabel yang digunakan pada konfigurasi aplikasi.
+
+Gunakan Server Key dan Client Key dari lingkungan Sandbox untuk pengujian.
+
+Pastikan URL webhook atau Payment Notification Midtrans diarahkan ke endpoint:
+
+```text
+/peserta/payment/notification
+```
+
+### 7. Jalankan Aplikasi
+
+Jalankan frontend:
+
+```bash
+npm run dev
+```
+
+Buka terminal baru, kemudian jalankan server Laravel:
+
+```bash
+php artisan serve
+```
+
+Akses aplikasi melalui browser:
+
+```text
+http://127.0.0.1:8000
+```
+
+## 📖 Panduan Penggunaan Aplikasi
+
+### A. Penggunaan sebagai Peserta
+
+1. Buka halaman utama aplikasi.
+2. Pilih menu event untuk melihat daftar event lari.
+3. Pilih event yang ingin diikuti.
+4. Buat akun melalui menu registrasi peserta jika belum memiliki akun.
+5. Login menggunakan akun peserta.
+6. Pilih event dan isi formulir pendaftaran.
+7. Masukkan kode kupon apabila tersedia.
+8. Periksa ringkasan pendaftaran dan total pembayaran.
+9. Lakukan pembayaran melalui Midtrans.
+10. Periksa status pembayaran dan pendaftaran melalui menu event saya.
+
+### B. Penggunaan sebagai Admin
+
+1. Login menggunakan akun yang memiliki hak akses admin.
+2. Masuk ke halaman dashboard admin.
+3. Kelola data event melalui menu Events.
+4. Kelola kategori dan kota melalui menu Categories dan Cities.
+5. Tambahkan atau kelola kupon melalui menu Coupons.
+6. Pantau data peserta melalui menu Participants.
+7. Lihat peserta berdasarkan event yang dipilih.
+8. Ekspor data peserta apabila diperlukan.
+
+## 📁 Struktur Folder
+
+```text
+project-web-lari/
+│
+├── app/
+│   ├── Http/
+│   │   └── Controllers/
+│   │       ├── Admin/
+│   │       └── Participant/
+│   └── Models/
+│
+├── bootstrap/
+├── config/
+├── database/
+│   ├── migrations/
+│   ├── factories/
+│   └── seeders/
+│
+├── public/
+├── resources/
+│   └── views/
+│
+├── routes/
+│   ├── web.php
+│   └── auth.php
+│
+├── storage/
+├── tests/
+├── .env.example
+├── artisan
+├── composer.json
+├── package.json
+└── README.md
+```
+
+## 🔐 Hak Akses Pengguna
+
+| Pengguna | Hak Akses |
+|---|---|
+| Peserta | Melihat event, mendaftar, dan melakukan pembayaran |
+| Admin | Mengelola event, kategori, kota, kupon, dan peserta |
+
+## ⚠️ Catatan
+
+- Pastikan database sudah dikonfigurasi sebelum menjalankan aplikasi.
+- Akun admin harus memiliki hak akses admin agar dapat membuka dashboard admin.
+- Gunakan kredensial Midtrans Sandbox untuk pengujian pembayaran.
+- Jangan membagikan file `.env` karena berisi informasi konfigurasi dan kredensial aplikasi.
+- Pastikan webhook Midtrans dapat diakses agar pembaruan status pembayaran berjalan dengan baik.
+
+## 👨‍💻 Developer
+
+**Project:** RunEvent – Platform Pendaftaran Event Lari
+
+**Repository:** https://github.com/sensehasan16/project-web-lari
+
+**Framework:** Laravel
+
+---
+
+Dikembangkan sebagai project aplikasi web untuk pengelolaan dan pendaftaran event lari secara online.
