@@ -109,11 +109,11 @@ Buka file `.env`, kemudian sesuaikan konfigurasi database.
 Contoh menggunakan MySQL:
 
 ```env
-DB_CONNECTION=mysql
+DB_CONNECTION=
 DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_DATABASE=project_web_lari
-DB_USERNAME=root
+DB_USERNAME=
 DB_PASSWORD=
 ```
 
